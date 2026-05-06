@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  
+  --color-primary: #4F46E5;
+  --color-primary-hover: #4338CA;
+  
+  --color-background: #F8FAFC;
+  
+  --color-sidebar-bg: #1E1B4B;
+  --color-sidebar-active: #4F46E5;
+  --color-sidebar-text: #C7D2FE;
+  
+  --color-card-bg: #FFFFFF;
+  --color-card-border: #E2E8F0;
+  
+  --color-text-primary: #1E293B;
+  --color-text-secondary: #64748B;
+  
+  --color-success: #10B981;
+  --color-warning: #F59E0B;
+  --color-danger: #EF4444;
+  --color-info: #3B82F6;
+  
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+:root {
+  --font-jakarta: 'Plus Jakarta Sans', sans-serif;
+}
+
+body {
+  @apply bg-background text-text-primary font-sans antialiased;
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary text-white px-4 py-2 rounded-lg text-sm font-medium hover:bg-primary-hover transition-colors shadow-sm;
+  }
+  
+  .btn-outline {
+    @apply border border-card-border text-text-primary px-4 py-2 rounded-lg text-sm hover:bg-background transition-colors;
+  }
+
+  .card {
+    @apply bg-white border border-card-border rounded-xl shadow-sm overflow-hidden;
+  }
+
+  .input-field {
+    @apply border border-card-border rounded-lg px-4 py-3 w-full text-sm focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-all;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e0;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a0aec0;
+}
